@@ -1,3 +1,4 @@
+
 # 🎓 AI POWERD CAREER PATH PREDICTION AND JOB MATCHING SYSTEM
 
 An AI-powered career guidance and job placement prediction system for B.Tech students.
@@ -65,3 +66,6 @@ streamlit run app.py
 - `placement_encoders.pkl` — Label encoders
 - `career_model.pkl` — Trained career path model
 - `requirements.txt` — Python dependencies
+=======
+# AI-POWERD-CAREER-PATH-PREDICTION-AND-JOB-MATCHING-SYSTEM
+ 86286036a173246ff79409af0f816023f3c0d3c4
