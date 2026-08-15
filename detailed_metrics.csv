@@ -1,0 +1,5 @@
+Metric,Placement Model (%),Career Path Model (%)
+Accuracy,83.72,100.00
+Precision,84.85,100.00
+Recall,93.33,100.00
+F1 Score,88.89,100.00

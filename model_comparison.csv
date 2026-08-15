@@ -1,0 +1,3 @@
+Model,Algorithm,Dataset,Dataset Size,Test Size,Accuracy (%),Precision (%),Recall (%),F1 Score (%),Classes
+Placement Prediction,Gradient Boosting Classifier,Job Placement Data,215,43,83.72,84.85,93.33,88.89,2
+Career Path Prediction,Random Forest Classifier,Career Path Data,12,12,100.00,100.00,100.00,100.00,10
